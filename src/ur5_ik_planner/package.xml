@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>ur5_ik_planner</name>
+  <version>0.1.0</version>
+  <description>
+    Inverse kinematics and collision-free trajectory planning for a
+    simulated UR5 6-axis robotic arm in Gazebo/RViz (ROS 1 Noetic).
+    Project 1: Robotic Arm Kinematics &amp; Path Planning.
+  </description>
+
+  <maintainer email="you@example.com">your_name</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <depend>rospy</depend>
+  <depend>roscpp</depend>
+  <depend>std_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>trajectory_msgs</depend>
+  <depend>visualization_msgs</depend>
+  <depend>tf2_ros</depend>
+  <depend>tf2_geometry_msgs</depend>
+
+  <!-- UR5 description + Gazebo/controller stack. These come from the
+       universal_robots ROS-Industrial packages; install via:
+         sudo apt install ros-noetic-universal-robots
+       or build from source from the Universal_Robots_ROS_Driver /
+       universal_robot repositories if you need a version not in apt. -->
+  <exec_depend>ur_description</exec_depend>
+  <exec_depend>ur_gazebo</exec_depend>
+  <exec_depend>gazebo_ros</exec_depend>
+  <exec_depend>joint_state_publisher</exec_depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>rviz</exec_depend>
+  <exec_depend>controller_manager</exec_depend>
+  <exec_depend>position_controllers</exec_depend>
+  <exec_depend>joint_trajectory_controller</exec_depend>
+
+  <export>
+  </export>
+</package>
